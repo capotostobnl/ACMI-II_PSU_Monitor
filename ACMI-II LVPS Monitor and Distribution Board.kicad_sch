@@ -1,0 +1,144 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "88e57a81-cd5f-47b2-b68c-bf249e42aae1")
+	(paper "B")
+	(title_block
+		(title "ACMI-II LVPS Monitor and Distribution")
+		(date "2026-04-11")
+		(rev "-")
+	)
+	(lib_symbols)
+	(sheet
+		(at 12.7 24.13)
+		(size 31.75 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "7764b04b-a29e-4055-8644-937f912c3989")
+		(property "Sheetname" "MCU"
+			(at 12.7 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 12.7 28.5246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ACMI-II LVPS Monitor and Distribution Board"
+				(path "/88e57a81-cd5f-47b2-b68c-bf249e42aae1"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 15.24)
+		(size 31.75 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "982d1074-96e0-43ce-bf04-ef7e689194e3")
+		(property "Sheetname" "POWER SUPPLIES"
+			(at 12.7 14.5284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER SUPPLIES.kicad_sch"
+			(at 12.7 19.6346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ACMI-II LVPS Monitor and Distribution Board"
+				(path "/88e57a81-cd5f-47b2-b68c-bf249e42aae1"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "NSLS-II.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAdRl06AEY8uCjQsuoBqCqpHZGplrgd3TIv0LGCtBGK/tq8nF+mHbJoMTZLPTzIagMCswCl
+				AK0AWcIov6H06Og2eOucuZ7bsLu44za507BhBGPDdTR9O3nLfS1yc7AG12U60hnfjAxu49HBnN+K
+				jKcxt2UP5/3NwfchfBJqKtFHo85dJn8ikb4ZGZw3tyvI4HLmNB4uW1RsHfTGW0WXydAyxe0YSH+w
+				LTJn47h46xjI530/tk/uuLkAACBAwKOR7wc+GtEiG+dqHU+kOy5nuotvhYHk7vHhN+a2T3c3CgAC
+				BD4YHBons9kwCgJPo0dUkuQvNCczbQyRvpsMxYxxUvd+Eq/qg8rKLg8YI3FZWb0shWppS60sKqtV
+				VxaiVhgs61LgdDhNG3x/FClKglmwKqJzyveQx3aHD0oi9HaXD5JEEEaHEPr57pAUHZLPpU/3OamU
+				JHfIp0MYY/SU/kcaHfr/jA+9KCmV/v4x6rrOo7sZ3017UGz5o3Hh1eNlQ41GAz0WAGTMUXjL7w/n
+				iXikNQGVhSwVwroul4oxFYXC7GT+xDJMtjLBSBUwpoqeS+BlIbRJnSiGCAqBpFYdoku9yEc7vsjf
+				2goW34xZhULZiJd1wuiLHR+VuCyKzeqEMa8+B+8XveOT7AQ1P8SbfktvRgnWklHZpJVFYRSEvaT0
+				oEOHwBiLMdf8gQWrQwZACDqrYP3Qo7I/5LIKDQ+VRqmoiHpNQAg8XG5I++ZM5rr5XGJVTYmYSJL0
+				f/oxRlA0pQECBvLRCL7p8WV8W1EWDYpOHdJACORTj94daonTB91i1Vrs1ZZKZVRFycsD9pTK0shQ
+				meKL0SEqL9Q1TavqarKYyxyGOj7qDkLQCbahVjGi1eGl5A7Nl/PBOLM60bRIo9XhNalprkGalBS0
+				quOD7xaV1YmySFVtuKhamTAmq2xDdtULfTCasAtBIrMLFaM/qbaCMdRE2oYJwdpJ8stOqrVgzOXB
+				uiguUbkgUAKB6KhBQTQkIyIiSZJCWgMRESGKMIxIuQFSaBTJUAiDMAiEIAiCkAiDURCGGGUIIYgQ
+				gggis8QHcQOKlv2K/Lp1JAejKVPKWDkotoSBb0mKM/lBQkHB4MtCUk8Ij0DgOePkiryNdXh2BR7A
+				K5JS4ak1qNLinEvU2mZjlsM4abfrMImlPo+xoLg6CrWyF4sfxnzHCclhXlszh0ktUNa6yaZbdJCz
+				hZmhTA7L/RK5hd2iTyBc50k558bOwLtXLOKd1DEaf/p6wGaFyKcwvTNweDL7fI32T8UdIPF79FEx
+				PI7tCXUKu6CDwtWai835E9Ow1HNP+UkfMYpSlc/YPlZnZxrRAEofOxSUXjCdIa8dHqiyqPeAgNjy
+				9WuglOgIbS5t7tlU/LNazQUpDI/+DomAses1KnqCYGhKjdKbpp8e1wLJpGNQZQOfpfwnltionISK
+				cbDmkkOacsDxepTrdlQZx12ywp11bue4jci/oODn25KRmFBnGOVOJL1r7cXWQebo+S24WkB8m4jR
+				dmkdmlZA5tBpvfloSeRpTX2wiP5su+kfENJAsz7/Q9UvC1Bjhy/OwV+Lse7FznwJyvwIARqTUhsE
+				xjAkligLPdiZEl5wYmwNyjzEddEM2iphELgZFkozIVuI8KG0DkoPJMchHMxna7cQeq3tZudY3THj
+				tMxmG5StO/ZqzAJ1p5EIDkMv/hUDCPw+0Jvr4KBk1LLxKMbMzK6AYLH6xaqhGfjLJcdil6ZJsN3i
+				HkkIfHbjvWW2bbUO3SI7TmRz99Sv8GYRR9iqRUi/q7QEJQmB0CYWDcKY2nfC1q2BMSCRFdEpFQic
+				3ov+AaGQ3IKPHapq5b/XsBiTh1Y7tENKB07fsIM7lvQgEp7cvyUMzzYBbj3ehTa+F76FAjUt6jes
+				/p74KxrhZ41iP5B0NC2ktjj1mVooBQSEhyouAyKGh0DnFAABuLE+1HPSdrfErN7Fnf5/7KgFlYeB
+				prej6sGU1K1/xgGCtSZsqQU6g/OBvkfPlPN+tFPBVrjsb+J/SAA91cPECqQAR2Gz6fLs2HzRM2oP
+				7thpR6z3ZLWjNAa4DAnwLmQcGjwOBpb8OH4QHyFL4lqcuEGutILghVyjfrRmmriVwUUspaDBEWqk
+				oLGnuHGsW/SCEyORKhPdiSMmo7yCapu5scFOSjfobiUidACseMt3u1DKMcu/dUwwo4SsNBQwMNyw
+				pFI7LW5QJyxI2kDQF7E0VBWKCXgkzQLCfn5RzbpGCRBf9DmH5m4mKQQzGEqb6SsrUGvBL6AtMjRX
+				eXY3hrfQP+MhTYheLSs1EyuEw2yUgUQCtDHgddTJrxXqb7BLkA8u+3t1qkaR4wW5smCx6DWeCXqV
+				QDSe+NubwzsBcDG4wVr7GAmJh0wuklaI5qX9sMtRUYZa0mn+BcDjqmApZb45ewcjM1TSkD0lIHgf
+				yEpA2P/RO5Lo9ut+zwencuZ7mc0j6pQlNLk4ipInxcpjq4055XGOo5dR+Ohbjklz+uMHUQM=|
+			)
+			(checksum "4B1F59983388586E1D3CFDB45AF5FBD1")
+		)
+	)
+)
